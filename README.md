@@ -16,5 +16,5 @@ Here are some ideas to get you started:
 -->
 - ⚙️ Deepening my hardware fundamentals with **Verilog / RTL design** — digital circuit design, verification, and computer architecture
 - 🎯 Targeting roles at the hardware↔software boundary: GPU/AI accelerator design, digital verification, systems engineering
-- 🤝 Open to collaborating on hardware-software projects — especially anything GPU/accelerator-adjacent
+- 🤝 Open to collaborating on hardware-software projects 
 - 📫 tshiven@ucla.edu · https://www.linkedin.com/in/shiven-tiwari/ · UCLA EE
